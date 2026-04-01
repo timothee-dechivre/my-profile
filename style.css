@@ -1,0 +1,133 @@
+body {
+	background-color: mediumpurple;
+  font-family: "Playfair Display", serif;
+    margin: 300px auto;
+
+}
+
+ h1, h2, h3, h4, h5 {
+  font-family: "Cantata One", serif;
+  font-weight: 700;
+  font-style: normal;
+  
+}
+
+
+h1 {
+	color: mediumpurple;
+	font-weight: 700;
+	letter-spacing: 2px;
+	font-size: 30px;
+	text-transform: uppercase;
+
+}
+
+h2 {
+	color: mediumpurple;
+	font-weight: 400;
+	letter-spacing: 2px;
+	font-size: 30px;
+}
+
+h3 {
+	color: mediumpurple;
+	font-weight: 300;
+	letter-spacing: 2px;
+	font-size: 30px
+}
+
+h4 {
+	color: mediumpurple;
+	font-weight: 300;
+	letter-spacing: 2px;
+	font-size: 30px
+}
+h5 {
+	color: mediumpurple;
+	font-weight: 200;
+	letter-spacing: 2px;
+	font-size: 30px
+}
+a {
+	font-family: "Playfair Display", serif;
+	text-decoration: none;
+	color: #6B72E1;
+	font-weight: bolder;
+
+}
+
+a:hover {
+	color: lightblue;
+}
+
+p {
+	font-size: 20px;
+	font-weight: 300;
+}
+
+.container {
+	width: 700px;
+	margin: 40px auto;
+
+} 
+@media (max-width: 760px) {
+	.container {
+		width: 600px;
+	}
+}
+
+@media (max-width: 500px) {
+	.container {
+		width: 400px;
+	}
+}
+
+.card-white {
+	background: white;
+    padding: 60px;
+    margin: 15px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0.1);
+    border-radius: 4px 0px;
+    text-align: center;
+
+	}
+
+.img-circle {
+	border-radius: 50%;
+}
+
+.btn-blue {
+	background-color: #6B72E1;
+	color: white;
+	padding: 15px 20px;
+	border-radius:4px;
+}
+
+.btn-blue:hover {
+	background-color: black;
+	color: white;
+}
+
+.list-inline {
+	list-style: none;
+	padding-left: 0px;
+}
+
+.list-inline li {
+	display : inline;
+	padding: 10px;
+}
+
+.list-inline i {
+	font-size: 50px;
+	color: rgb(230, 230, 230)
+}
+
+.list-inline i:hover {
+	color: black;
+}
+
+
+#introduction p {
+	margin-bottom: 40px;
+}
